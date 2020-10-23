@@ -10,6 +10,7 @@
 * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
+* [Ömer Faruk Doğru](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-Do%C4%9Fru)
 
 ### 💻 Project
 * [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
