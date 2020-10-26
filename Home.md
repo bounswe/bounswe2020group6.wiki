@@ -37,5 +37,6 @@
 * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-%C3%96zdemir)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 * [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)
+* [Ali Ramazan Mert](https://github.com/bounswe/bounswe2020group6/wiki/Ali-Ramazan-Mert)
 
 ![group photo](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Media/group-photo.png?raw=true)
