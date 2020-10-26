@@ -105,17 +105,17 @@
 
         - **1.1.7.3.1** Users shall be able to create a new paper.
         - **1.1.7.3.2** Users shall be able to create a new project.
-        - **1.1.7.3.3** Users shall be able to see the status of their paper(s).
-        - **1.1.7.3.4** Users shall be able to see the status of their project(s).
-        - **1.1.7.3.5** Users shall be able to edit the specifications of their paper(s).
-        - **1.1.7.3.6** Users shall be able to edit the specifications of their project(s).
-        - **1.1.7.3.7** Users shall be able to see their paper(s) in progress.
-        - **1.1.7.3.8** Users shall be able to see their project(s) in progress.
-        - **1.1.7.3.9** Users shall be able to edit the specifications of their paper(s) in progress.
-        - **1.1.7.3.10** Users shall be able to edit the specifications of their project(s) in progress.
-        - **1.1.7.3.11** Users shall be able to invite another user to collaborate on their paper(s) in progress.
-        - **1.1.7.3.12** Users shall be able to invite another user to collaborate on their project(s) in progress.
-        - **1.1.7.3.13** Users shall be able to accept or reject another users invitation to collaborate on their paper or project
+        - **1.1.7.3.3** Users shall be able to see the status of his/her paper(s).
+        - **1.1.7.3.4** Users shall be able to see the status of his/her project(s).
+        - **1.1.7.3.5** Users shall be able to edit the specifications of his/her paper(s).
+        - **1.1.7.3.6** Users shall be able to edit the specifications of his/her project(s).
+        - **1.1.7.3.7** Users shall be able to see his/her paper(s) in progress.
+        - **1.1.7.3.8** Users shall be able to see his/her project(s) in progress.
+        - **1.1.7.3.9** Users shall be able to edit the specifications of his/her paper(s) in progress.
+        - **1.1.7.3.10** Users shall be able to edit the specifications of his/her project(s) in progress.
+        - **1.1.7.3.11** Users shall be able to invite another user to collaborate on his/her paper(s) in progress.
+        - **1.1.7.3.12** Users shall be able to invite another user to collaborate on his/her project(s) in progress.
+        - **1.1.7.3.13** Users shall be able to accept or reject another users invitation to collaborate on his/her paper or project
 
   - #### **1.1.8 Search Page**
 
@@ -191,6 +191,6 @@
   - **2.4.2** The system shall force users to use strong passwords that contain a lowercase letter, an uppercase letter, a number and a special character and contain 6-24 characters in total.
   - **2.4.3** The system shall store only the hashed version of passwords.
   - **2.4.4** The system shall force users to change their passwords once a year.
-  - **2.4.5** The system shall deny all the access attempts to an account after three failed access attempts until user re-validates their account via a link sent in an email.
+  - **2.4.5** The system shall deny all the access attempts to an account after three failed access attempts until user re-validates his/her account via a link sent in an email.
   - **2.4.6** The system shall provide a validation code for users during registration.
   - **2.4.7** The system shall be protected against SQL injection and DDOS attacks.  
