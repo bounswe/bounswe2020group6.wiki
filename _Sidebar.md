@@ -1,5 +1,4 @@
 ### 🎓  Team Members
-<space><space>current
 * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)  
 * [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can)
 * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Topta%C5%9F)
@@ -10,8 +9,6 @@
 * [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
 * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş)
 * [Ömer Faruk Doğru](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-Do%C4%9Fru)
-
-former
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
 
