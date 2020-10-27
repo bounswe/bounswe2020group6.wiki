@@ -26,19 +26,22 @@
 * [Practice-App](https://github.com/bounswe/bounswe2020group6/tree/master/practice-app)
 
 ## Team Members ##
-* [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
+1. **Current Members**
 * [Ali Ramazan Mert](https://github.com/bounswe/bounswe2020group6/wiki/Ali-Ramazan-Mert)
-* [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karaka%C5%9F)
-* [Cihat Kapusuz](https://github.com/bounswe/bounswe2020group6/wiki/Cihat-Kapusuz)
-* [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)
-* [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can) (_Communicator_)
-* [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-G%C3%BClperi-Er)
+* [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş) 
+* [Cihat Kapusuz](https://github.com/bounswe/bounswe2020group6/wiki/Cihat-Kapusuz) 
+* [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)  
+* [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can)
+* [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-G%C3%BClperi-Er)  
 * [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-I%C5%9EIKTA%C5%9E)
-* [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)
+* [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)   
 * [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Topta%C5%9F)
-* [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-%C3%96zdemir)
+* [Ömer Faruk Doğru](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-Do%C4%9Fru)
+* [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
+* [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)  
+2. **Former Members**
+* [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
 * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
-* [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)
 
 
 ![group photo](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Media/group-photo.png?raw=true)
