@@ -1,3 +1,5 @@
+Cmpe352 Communication Plan
+
 | Where  | Purpose | Frequency  | Audience | Channel  |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | Slack | Keeping each other informed about progress | Anytime |	All members | Online  | 
@@ -8,4 +10,27 @@
 | Piazza | Communication With The Customer | Anytime |	All members | Online  | 
 | Zoom | Weekly Review | Every Thursday @ 12 PM | All members | Online  | 
 
+
+========================================================================================================================
+
+Cmpe451 Communication Plan
+
+| Where  | Purpose | Frequency  | Audience | Channel  |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Slack | Keeping each other informed about progress | Anytime | All members | Online  | 
+| Github | Following Overall Work / Issue Management | Every Thursday @ 12 PM |	All members | Face-to-face | 
+| Whatsapp | Urgent Communication | Anytime |	All members | Online  | 
+| Piazza | Communication With The Customer | Anytime |	All members | Online  | 
+| Zoom | Weekly Review | Every Tuesday @ 3 PM | All members | Online  | 
+| Zoom | Subgroup Communication | Anytime | Subteams | Online  | 
+
+========================================================================================================================
+
+Subteams
+
+| Team | People | People | People | People |
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Backend | Enes | Ömer Faruk Özdemir | Hamza |  Hazer | 
+| Frontend | Ali | Emilcan | Cemre |  Ömer Faruk Dönmez | 
+| Mobile | Gülperi | Cihat Kapusuz | Tuba |  Doğukan | 
 
