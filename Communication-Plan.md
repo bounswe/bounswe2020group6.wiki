@@ -11,7 +11,8 @@
 | Zoom | Weekly Review | Every Thursday @ 12 PM | All members | Online  | 
 
 
-==================================================================
+======================================================================== 
+
 **Cmpe451 Communication Plan**
 
 | Where  | Purpose | Frequency  | Audience | Channel  |
@@ -23,7 +24,8 @@
 | Zoom | Weekly Review | Every Tuesday @ 3 PM | All members | Online  | 
 | Zoom | Subgroup Communication | Anytime | Subteams | Online  | 
 
-===================================================================
+=========================================================================
+
 **Subteams**
 
 | Team | Person 1 | Person 2 | Person 3 | Person 4 |
