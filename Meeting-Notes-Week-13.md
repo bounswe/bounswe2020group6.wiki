@@ -26,7 +26,7 @@
 1. Welcoming and meeting with newcomers.
 2. Reviewing the work done in CmpE 352. 
 3. Forming subgroups for various(android, backend, frontend) development areas. 
-4. Deciding on which technologies/frameworks will be used during development.
+4. Brain-storming on which technologies/frameworks will be used during development.
 5. [CmpE 451 Assignment 1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)
 
 ## Meeting Notes  
