@@ -25,7 +25,7 @@
 1-Review user-case class and sequence diagrams, discuss missing points.  
 2-Review user feedback on sequence diagrams.  
 3-Decide on meeting schedule due to remote education.  
-**[Assingment5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW5.pdf)**    
+**[Assingment5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW5.pdf)**    
 
 ## Meeting Notes  
 1-**Use Case**  
