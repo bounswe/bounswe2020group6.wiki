@@ -33,6 +33,10 @@
     1. Android subgroup members:
     2. Backend subgroup members:
     3. Frontend subgroup members: Ali Ramazan Mert, Cemre Efe Karakaş, Emilcan Arıcan, Ömer Faruk Özdemir.
+2. Project requirements will be revised and updated.
+3. User scenarios and mockups will be revised and updated.
+4. Diagrams will be revised and updated.
+5. Project plan will be revised and updated.
 
 **Issues**  
 ------  
