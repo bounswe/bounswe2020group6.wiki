@@ -30,9 +30,9 @@
 ## Meeting Notes  
 
 1. 3 development subgroups (android, backend, frontend) are created.
-  1. Android subgroup members:
-  2. Backend subgroup members:
-  3. Frontend subgroup members: Ali Ramazan Mert, Cemre Efe Karakaş, Emilcan Arıcan, Ömer Faruk Özdemir.
+    1. Android subgroup members:
+    2. Backend subgroup members:
+    3. Frontend subgroup members: Ali Ramazan Mert, Cemre Efe Karakaş, Emilcan Arıcan, Ömer Faruk Özdemir.
 
 **Issues**  
 ------  
