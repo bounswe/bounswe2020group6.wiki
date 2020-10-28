@@ -24,7 +24,7 @@
  
 ## Agenda    
 1. Welcoming and meeting with newcomers.
-2. Rewieving the work done in CmpE 352. 
+2. Reviewing the work done in CmpE 352. 
 3. Forming subgroups for various(android, backend, frontend) development areas. 
 4. Deciding on which technologies/frameworks will be used during development.
 5. [CmpE 451 Assignment 1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)
@@ -44,8 +44,9 @@
 ------  
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
-| **Creating Meeting Notes 12** | _Ömer Faruk_ | _22.05.2020 23.59_ |
-| **Assigning Issues Of Week 12** | _Ömer Faruk_| _22.05.2020 23.59_ |
-| **Creation Of Author Rendering Endpoint** | _Emilcan,Cemre,Dogukan,Salih_ | _22.05.2020 23.59_ |
-| **Extending Thirdparty API Functionalities** | _Gülperi,Enes,Hazer_ | _22.05.2020 23.59_ |
-
+| **Creating Meeting Notes 13** | _Emilcan Arıcan_ | _28.10.2020 23.59_ |
+| **Assigning Issues Of Week 13** | _Doğukan Kalkan_| _28.10.2020 23.59_ |
+| **Revise and Update Diagrams ** | __ | _02.11.2020 23.59_ |
+| **Revise and Update Project Plan** | __ | _02.11.2020 23.59_ |
+| **Revise and Update User Scenarios and Mockups** | __ | _02.11.2020 23.59_ |
+| **Revise and Update Requirements** | __ | _02.11.2020 23.59_ |
