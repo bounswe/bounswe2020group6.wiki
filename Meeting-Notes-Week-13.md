@@ -46,7 +46,7 @@
 | :---:      | :---:       | :---:           |
 | **Creating Meeting Notes 13** | _Emilcan Arıcan_ | _28.10.2020 23.59_ |
 | **Assigning Issues Of Week 13** | _Doğukan Kalkan_| _28.10.2020 23.59_ |
-| **Revise and Update Diagrams ** | __ | _02.11.2020 23.59_ |
+| **Revise and Update Diagrams** | _Ali Ramazan Mert, Cihat Kapusuz, Hamza Işıktaş, Hazer Babur_ | _02.11.2020 23.59_ |
 | **Revise and Update Project Plan** | __ | _02.11.2020 23.59_ |
 | **Revise and Update User Scenarios and Mockups** | __ | _02.11.2020 23.59_ |
 | **Revise and Update Requirements** | __ | _02.11.2020 23.59_ |
