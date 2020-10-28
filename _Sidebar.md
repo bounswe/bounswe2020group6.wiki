@@ -17,7 +17,7 @@
     * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 
 ### 💻 Project
-* [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
+* [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements)
 * [Customer Questions & Answers](https://github.com/bounswe/bounswe2020group6/wiki/Questions-to-Customer-and-Answers-of-Customer)
 * [User Scenarios&Mockups](https://github.com/bounswe/bounswe2020group6/wiki/User-Scenarios)
