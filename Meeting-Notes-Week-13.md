@@ -1,0 +1,45 @@
+## Meeting 13 - 27.10.2020 - 15:00 - Zoom
+
+**Note Taker:**  
+* [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan) 
+  
+## Participants:  
+
+#### Attended:  
+* [Ali Ramazan Mert](https://github.com/bounswe/bounswe2020group6/wiki/Ali-Ramazan-Mert)
+* [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş) 
+* [Cihat Kapusuz](https://github.com/bounswe/bounswe2020group6/wiki/Cihat-Kapusuz) 
+* [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)  
+* [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can)
+* [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-G%C3%BClperi-Er)  
+* [Hamza Işıktaş](https://github.com/bounswe/bounswe2020group6/wiki/Hamza-I%C5%9EIKTA%C5%9E)
+* [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)   
+* [Muhammed Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Topta%C5%9F)
+* [Ömer Faruk Doğru](https://github.com/bounswe/bounswe2020group6/wiki/%C3%96mer-Faruk-Do%C4%9Fru)
+* [Ömer Faruk Özdemir](https://github.com/bounswe/bounswe2020group6/wiki/Ömer-Faruk-Özdemir)
+* [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)  
+
+#### Did not attend:  
+* None 
+ 
+## Agenda    
+1-Review current progress on API creation assingment.  
+2-Do last plannings of the API creation.  
+**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)**    
+
+## Meeting Notes  
+
+1. 3 development subgroups (android, backend, frontend) are created.
+  1. Android subgroup members:
+  2. Backend subgroup members:
+  3. Frontend subgroup members: Ali Ramazan Mert, Cemre Efe Karakaş, Emilcan Arıcan, Ömer Faruk Özdemir.
+
+**Issues**  
+------  
+| Assignment | Assignee | Deadline |
+| :---:      | :---:       | :---:           |
+| **Creating Meeting Notes 12** | _Ömer Faruk_ | _22.05.2020 23.59_ |
+| **Assigning Issues Of Week 12** | _Ömer Faruk_| _22.05.2020 23.59_ |
+| **Creation Of Author Rendering Endpoint** | _Emilcan,Cemre,Dogukan,Salih_ | _22.05.2020 23.59_ |
+| **Extending Thirdparty API Functionalities** | _Gülperi,Enes,Hazer_ | _22.05.2020 23.59_ |
+
