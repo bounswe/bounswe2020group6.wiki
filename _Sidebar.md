@@ -44,13 +44,13 @@
 ### Milestones
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
 ### 📎 Assignments
-* [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/Cmpe352HW1.pdf)
-* [Assignment #2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW2.pdf)
-* [Assignment #3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW3.pdf)
-* [Assignment #4](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW4.pdf)
-* [Assignment #5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW5.pdf)
-* [Assignment #6](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW6.txt)
-* [Assignment #7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)
+* [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/Cmpe352HW1.pdf)
+* [Assignment #2](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW2.pdf)
+* [Assignment #3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW3.pdf)
+* [Assignment #4](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW4.pdf)
+* [Assignment #5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW5.pdf)
+* [Assignment #6](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW6.txt)
+* [Assignment #7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW7.pdf)
 ### 🔍 Issue Labels
 * [Issue Labels - Man Page](https://github.com/bounswe/bounswe2020group6/wiki/Issue-Labels)
 ### 📞 Communication Plan
