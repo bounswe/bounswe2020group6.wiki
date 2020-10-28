@@ -25,7 +25,7 @@
 1-Review Project Plan Feedback.
 2-Decide on what to do about API creation assingment.
 3-Read assingment7 and examine prior years' API documentations.  
-**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)**    
+**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW7.pdf)**    
 
 ## Meeting Notes  
 1-Everyone will research tools for the assingment.
