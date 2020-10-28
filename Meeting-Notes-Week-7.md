@@ -25,7 +25,7 @@
 1-Further review user-case class and sequence diagrams, discuss missing points.  
 2-Further review user feedback on sequence diagrams.  
 3-Read assingment6 and examine prior years' project plans.  
-**[Assingment6](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW6.txt)**    
+**[Assingment6](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW6.txt)**    
 
 ## Meeting Notes  
 1-**Use Case**  
