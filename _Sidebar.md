@@ -42,8 +42,8 @@
 * [Meeting #13 (27.10.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-13)
 
 ### Milestones
-1. [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
-2. [Milestone Report 2](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M2-Group6.pdf)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
+* [Milestone Report 2](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M2-Group6.pdf)
 
 ### 📎 Assignments
 * [Assignment #1](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/Cmpe352HW1.pdf)
