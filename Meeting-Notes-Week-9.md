@@ -25,7 +25,7 @@
 1-Review Project Plan Feedback.
 2-Decide on tasks in API creation assingment.
 3-Decide on milestone report tasks.
-**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)**    
+**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW7.pdf)**    
 
 ## Meeting Notes  
 
