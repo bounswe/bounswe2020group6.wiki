@@ -23,7 +23,7 @@
 ## Agenda    
 1-Review current progress on API creation assingment.  
 2-Do some planning on features of the API.  
-**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW7.pdf)**    
+**[Assingment7](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW7.pdf)**    
 **[Google scholar API](https://github.com/fredrike/googlescholar-api)**
 
 ## Meeting Notes  
