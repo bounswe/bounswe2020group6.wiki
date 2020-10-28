@@ -27,7 +27,7 @@
 4-Distribute tasks to members.  
 5-Go over last year's diagrams.  
 6-Review the last version(V1.0) of the requirements.  
-**[Assingment5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW5.pdf)**  
+**[Assingment5](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW5.pdf)**  
 
 ## Meeting Notes
   1-Discussed and inspected last year's diagrams, and commented on them according to PS.  
