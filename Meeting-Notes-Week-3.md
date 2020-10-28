@@ -25,7 +25,7 @@
 2-Read the customer feedback talk about it.  
 3-Plan a meeting with customer.  
 4-Brainstorm about user scenarios.  
-**[Assingment3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW3.pdf)**  
+**[Assingment3](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW3.pdf)**  
 
 ## Meeting Notes
   1-Talked over user feedback, decided actions with it.  
