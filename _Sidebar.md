@@ -1,6 +1,6 @@
 ### 🎓  Team Members
-1. **Current Members**
-* [Ali Ramazan Mert](https://github.com/bounswe/bounswe2020group6/wiki/Ali-Ramazan-Mert)
+* **Current Members**
+    * [Ali Ramazan Mert](https://github.com/bounswe/bounswe2020group6/wiki/Ali-Ramazan-Mert)
 * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karakaş) 
 * [Cihat Kapusuz](https://github.com/bounswe/bounswe2020group6/wiki/Cihat-Kapusuz) 
 * [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan)  
