@@ -23,7 +23,7 @@
 ## Agenda  
 1-Review user scenarios & mockups page.  
 2-Review requirements and requirements updates.   
-**[Assingment4](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352HWs/cmpe352HW4.pdf)**  
+**[Assingment4](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/cmpe352HW4.pdf)**  
 
 ## Meeting Notes
   1-TC number will be removed.  
