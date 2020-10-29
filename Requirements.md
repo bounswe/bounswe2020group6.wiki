@@ -29,7 +29,7 @@
 - #### **1.1.1 Registration**
     - **1.1.1.1** Users shall be able to register by providing name, surname, unique email address and password
     - **1.1.1.2** Users shall validate the e-mail address for completing the registration phase
-    - **1.1.1.3** Users shall be able to specify the research interests by tags
+    - **1.1.1.3** Users shall specify the research interests by tags
     - **1.1.1.4** Users shall provide the information about affiliation
 
 - **1.1.2** Users shall be able to search and view users, public papers and projects
