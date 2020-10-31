@@ -31,6 +31,6 @@
 | Team | Person 1 | Person 2 | Person 3 | Person 4 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
 | _Backend_ | Enes | Ömer Faruk Özdemir | Hamza |  Hazer | 
-| _Frontend_ | Ali | Emilcan | Cemre |  Ömer Faruk Dönmez | 
+| _Frontend_ | Ali | Emilcan | Cemre |  Ömer Faruk Doğru | 
 | _Mobile_ | Gülperi | Cihat Kapusuz | Tuba |  Doğukan | 
 
