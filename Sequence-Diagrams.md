@@ -1,10 +1,10 @@
 # View Profile #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/view-profile.png)
 
-# Send Invitation to Collaborate #
+# Send Collaboration Invitation #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/send-invitation.png)
 
-# Accept/Reject Invitation #
+# Accept/Reject Collaboration Invitation #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/handle-invitation.png)
 
 # Create Project #
@@ -19,5 +19,5 @@
 # Rate User #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/rate-user.png)
 
-# See Upcoming or Former Events in Detail #
+# See Upcoming/Former Events in Detail #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/event-details.png)
