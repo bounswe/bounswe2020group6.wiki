@@ -1,24 +1,23 @@
-# See Upcoming Events in Detail #
-![](https://i.ibb.co/WHqTLK8/1.png)
+# See Upcoming or Former Events in Detail #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/event-details.png)
 
-# Search and Follow #
-![](https://i.ibb.co/FkpZN55/2.png)
+# Add tags to a Project #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/add-tag.png)
 
-# Be private #
-![](https://i.ibb.co/g77cZmM/3.png)
+# Send Invitation to Collaborate #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/send-invitation.png)
 
-# Make Comment #
-![Make Comment](https://raw.githubusercontent.com/bounswe/bounswe2020group6/master/Files/Diagrams/Sequence%20Diagrams/Make%20Comment%20Seq.%20Diag.%20v2.png)
-
-# File Complaints #
-![File Complaints](https://raw.githubusercontent.com/bounswe/bounswe2020group6/master/Files/Diagrams/Sequence%20Diagrams/File%20Conplains%20Seq.%20Diag.%20v2.png)
+# Accept/Reject Invitation #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/handle-invitation.png)
 
 # Create Project #
-![Create Project](https://raw.githubusercontent.com/bounswe/bounswe2020group6/master/Files/Diagrams/Sequence%20Diagrams/Create%20Project%20Seq.%20Diag.%20v2.png)
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/create-project.png)
 
-# Reject Collab Invitation #
-![Reject Collab Invitation](https://user-images.githubusercontent.com/44070728/78594445-fe74b680-7850-11ea-8da9-cdc34283d435.png)
+# Make Comment #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/make-comment.png)
 
-# Send Collab Request #
-![Send Collab Request](https://user-images.githubusercontent.com/44070728/78594442-fcaaf300-7850-11ea-9d22-ec5b08a51258.png)
+# Rate User #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/rate-user.png)
 
+# View Profile #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/view-profile.png)
