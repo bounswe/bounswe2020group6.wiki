@@ -159,31 +159,34 @@
 * He linked his Google Scholar account to his profile page. 
 
 ### User story
-* Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with academy. 
+* Atakan is a primary school student who wants to broaden his academic skills. His main goal is to share his knowledge with the world so that a better world could be established with the academy. 
 
 ### Scenario
-* The little philosopher visits his profile page using his android phone. He sees that he has 150k followers and by clicking his google scholar page link he sees that he has 98724 citations. There is an invite button that he can invite someone to his papers/projects. He also has an invitation box wherein he can see all invitations for him. He can accept or reject the invitations.
+* The little philosopher visits his profile page using his android phone. By clicking his google scholar page link he sees that he has 98724 citations. There is an invite button that he can invite someone to his papers/projects. He also has an invitation box wherein he can see all invitations for him. He can accept or reject the invitations.
  
 ### Action List
 * 1 . The little philosopher logs in using his android phone.
-* 2 . The little philosopher visits his profile page. He sees that he has 150k followers and he sees that he has 98724 citations. 
+* 2 . The little philosopher visits his profile page. He sees that he has 98724 citations. 
 * 3 . He looks at his pending paper and sees who is invited.
 * 4 . He searches for one specific user and invites him. 
 * 5 . He checks the appliers for his paper.
 
 ### Acceptance criteria
-* 1.1.5.1 Users shall login by email and password provided
-* 1.1.5.2 Users shall be able to send request to join the team of authors
-* 1.1.5.3 Users shall be able to accept or reject requests to join the team of authors
-* 1.1.5.4 Users shall be able to invite any academicians to participate
-* 1.1.5.5 Users shall be able to search related information about the upcoming conferences or journal special issues
-* 1.1.5.6 Users shall be able to rate and comment other users that s/he collaborated with
-* 1.1.5.7 Users shall be able to collaborate on more than one paper/project
-* 1.1.5.8 Users shall be able to have more than one paper/project topic posted
-* 1.1.5.9 Users shall be able to specify a deadline or make the deadline open for the paper/project
-* 1.1.5.10 Users shall not be able to delete a paper/project that is in progress
-* 1.1.6.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
-* 1.1.6.4 Users shall be able to see invitations that are sent from the other users
+*1.1.5 Users shall log in by email and password provided
+*1.1.6 Users shall be able to send a request to join the public papers or projects as collaborators
+*1.1.7 Users, as the owner of the papers or projects, shall be able to accept or reject requests
+*1.1.8 Users shall be able to invite any user to their papers/projects
+*1.1.9 Users shall be able to accept or reject invitations
+*1.1.10 Users shall be able to rate and comment on other users that they have collaborated with during the collaboration and after the project is completed
+*1.1.11 Users shall be able to collaborate on more than one paper/project
+*1.1.12 Users shall be able to have more than one paper/project topic posted
+*1.1.13 Users shall be able to specify a deadline for the paper/project
+*1.1.14 Users shall not be able to delete a paper/project that is in progress
+*1.1.20.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
+*1.1.20.4 Users shall be able to see invitations that are sent from the other users.
+*1.1.23.1 Users shall be able to search; other users, papers, projects, conferences, and journals within the system.
+*1.1.24.1 Users shall be able to see upcoming conferences.
+
 
 ###  Mockup
 * Atakan first logs in with his e-mail and password.
@@ -191,7 +194,7 @@
 
 ![login](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/login.png?raw=true)
 
-* Then home page is opened.
+* Then the home page is opened.
 * He goes to his profile page by clicking his own profile photo. (After closing the document)
 
 ![homepage](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/home%20page.png?raw=true)
@@ -201,20 +204,20 @@
 * He looks at his pending papers.
 * He invites users by invite button, looks at applicants by appliers button.
 
-![profile page](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/pp.png?raw=true)
+![Inked1_LI](https://user-images.githubusercontent.com/34350876/97912553-03093b00-1d5e-11eb-9dd5-fafea9ca18cf.jpg)
 
 * When he clicks invite button, this menu is opened.
 * He searches users to invite them.
 * He sees who is invited before.
 * He invites a user by clicking buttons.
 
-![invite](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/invite.png?raw=true)
+
+![Inked2_LI](https://user-images.githubusercontent.com/34350876/97912589-0d2b3980-1d5e-11eb-805f-7db5f636fb0d.jpg)
 
 * When he clicks Appliers button, this menu is opened.
 * He closes the menu touching the screen. (not on the menu but anywhere else)
 
-![accept](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/accept.png?raw=true)
-
+![Inked3_LI](https://user-images.githubusercontent.com/34350876/97912601-10bec080-1d5e-11eb-99ec-8168c872a30d.jpg)
 
 
 
