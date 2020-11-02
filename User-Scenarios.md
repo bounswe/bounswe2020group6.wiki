@@ -211,7 +211,6 @@
 * He sees who is invited before.
 * He invites a user by clicking buttons.
 
-
 ![Inked2_LI](https://user-images.githubusercontent.com/34350876/97912589-0d2b3980-1d5e-11eb-805f-7db5f636fb0d.jpg)
 
 * When he clicks Appliers button, this menu is opened.
