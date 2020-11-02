@@ -172,20 +172,20 @@
 * 5 . He checks the appliers for his paper.
 
 ### Acceptance criteria
-*1.1.5 Users shall log in by email and password provided
-*1.1.6 Users shall be able to send a request to join the public papers or projects as collaborators
-*1.1.7 Users, as the owner of the papers or projects, shall be able to accept or reject requests
-*1.1.8 Users shall be able to invite any user to their papers/projects
-*1.1.9 Users shall be able to accept or reject invitations
-*1.1.10 Users shall be able to rate and comment on other users that they have collaborated with during the collaboration and after the project is completed
-*1.1.11 Users shall be able to collaborate on more than one paper/project
-*1.1.12 Users shall be able to have more than one paper/project topic posted
-*1.1.13 Users shall be able to specify a deadline for the paper/project
-*1.1.14 Users shall not be able to delete a paper/project that is in progress
-*1.1.20.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
-*1.1.20.4 Users shall be able to see invitations that are sent from the other users.
-*1.1.23.1 Users shall be able to search; other users, papers, projects, conferences, and journals within the system.
-*1.1.24.1 Users shall be able to see upcoming conferences.
+* 1.1.5 Users shall log in by email and password provided
+* 1.1.6 Users shall be able to send a request to join the public papers or projects as collaborators
+* 1.1.7 Users, as the owner of the papers or projects, shall be able to accept or reject requests
+* 1.1.8 Users shall be able to invite any user to their papers/projects
+* 1.1.9 Users shall be able to accept or reject invitations
+* 1.1.10 Users shall be able to rate and comment on other users that they have collaborated with during the collaboration and after the project is completed
+* 1.1.11 Users shall be able to collaborate on more than one paper/project
+* 1.1.12 Users shall be able to have more than one paper/project topic posted
+* 1.1.13 Users shall be able to specify a deadline for the paper/project
+* 1.1.14 Users shall not be able to delete a paper/project that is in progress
+* 1.1.20.2 Users shall be able to link their Google Scholar or ResearchGate accounts.
+* 1.1.20.4 Users shall be able to see invitations that are sent from the other users.
+* 1.1.23.1 Users shall be able to search; other users, papers, projects, conferences, and journals within the system.
+* 1.1.24.1 Users shall be able to see upcoming conferences.
 
 
 ###  Mockup
