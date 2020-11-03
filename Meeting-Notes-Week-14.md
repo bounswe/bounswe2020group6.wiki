@@ -32,7 +32,7 @@
 ## Meeting Notes  
 
 1. Updated requirements reviewed with the customer.
-    1. Requirements 1.1.19 will be changed.
+    1. Requirement 1.1.19 will be changed.
     2. A requirement for password reset will be added.
     3. Ending collaboration functionality will be added.
     4. Follow functionalities will be added.
