@@ -42,19 +42,18 @@
   * - 1.1.1.4 Users shall provide the information about affiliation
 
 ### Mockup
-* Ertugrul wants to learn about mechanical physic in basketball. He visits the web page as a guest.
-* Then search for "mechanical physic".
-![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/home_page.png) 
-* Find a paper related to it. 
-![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/search_results.png)
-* After reading he wants to write comment
-![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Comments.png)
-* Writing a comment requires to be login.
-* In order to write a comment he decides to be a registered user.
-![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Warning.png)
-![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Registration-page.png)
-* After filling the registration form validation e-mail is sent. 
-![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/Validation-mail.png)
+* Ertugrul visits the web page.
+* He wants to search content but is unable to do so.
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/mockup1_1.png) 
+* He decides to register since all actions require to be registered.
+* He fills the registration form.
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/mockup1_2.png)
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/mockup1_3.png)
+* He confirms his account.
+* He searches for "mechanical physic".
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/mockup1_4.png)
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Mockups/Scenario1/mockup1_5.png)
+
 
 ## Registered User / Scenario 2
 
