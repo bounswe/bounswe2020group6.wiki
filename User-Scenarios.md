@@ -15,35 +15,34 @@
 * Learning mathematics like his mother tongue to be a gambler
 ### Preconditions
 * Ertugrul is not a member of the platform.
-* He visits the platform as a guest.
 
 ### User story
 * Ertugrul is a junior computer engineering student at Bogazici University. He wants to combine his computing and scientific skills with basketball and be the one who rules the whole game. He has been into basketball for as long as he can remember. 
 
 ### Scenario
-* Ertugrul first visits the web page as a guest. Then he looks for some mechanical physics papers to learn more about the movement of a basketball. He finds a paper and starts reading it. When he wants to comment, he isn't able to do it since he is not registered. After that he decides to be a registered user so that he can comment to posts, see what he has read up to now, publish papers and projects through his profile page, invite people to contribute to them and join academic collaborations; he provides his full name, password, and an e-mail address to register and validate his account. Since he is not an academician, he does not have to provide university-specific information or his social security number. 
+* Ertugrul first visits the web page to look for a physics paper about the movement of a basketball. He sees he has to register to view content. After that he decides to register, to be able to read posts, comment, see what he has read up to now, publish papers and projects through his profile page, invite people to contribute to them and join academic collaborations; he provides his full name, password, and an e-mail address to register and validate his account. He provides his interest tags, namely `engineering` and `physics`. He also specifies his affiliation.
+
 ### Action List
-* 1 . Ertugrul visits the web page as a guest.
-* 2 . He searches for "mechanical physic".
-* 3 . He finds a paper related to it.
-* 4 . He opens the document.
-* 5 . He wants to write a comment after reading.
-* 6 . He decides to register since writing a comment requires to be a registered user.
-* 7 . He fills the registration form.
- 
+* 1 . Ertugrul visits the web page.
+* 2 . He wants to search content but is unable to do so.
+* 3 . He decides to register since all actions require to be registered.
+* 4 . He fills the registration form.
+* 5 . He searches for "mechanical physic".
+* 6 . He finds a paper related to it.
+* 7 . He opens the document to read it.
 
 
 ### Acceptance criteria
 
 * 1.1.1 Users shall be able to search and see public papers or projects
-* 1.1.2 Guests should be able to see profile pages of authors, contributors and collaborators of papers and projects
-* 1.1.3 Guests shall be able to search related information about the upcoming conferences or journal special issues
-* 1.1.11 Registration
-* 1.1.11.1 Users shall be able to register by providing name, surname, unique email address and password
-* 1.1.11.2 Users shall validate the e-mail address for completing the registration phase
-* 1.1.11.3 Users shall be able to specify the research interests
-* 1.1.11.4 Users shall provide the information about affiliation
-* 1.1.11.5 Users shall be able to idendify themselves as student or academician
+* 1.1.2 Users shall be able to search and view users, public papers and projects
+* 1.1.3 Users shall be able to view profile pages of authors, and collaborators of papers and projects
+* 1.1.1 Registration
+  * - 1.1.1.1 Users shall be able to register by providing name, surname, unique email address and password
+  * - 1.1.1.2 Users shall validate the e-mail address for completing the registration phase
+  * - 1.1.1.3 Users shall specify the research interests by tags
+  * - 1.1.1.4 Users shall provide the information about affiliation
+
 ### Mockup
 * Ertugrul wants to learn about mechanical physic in basketball. He visits the web page as a guest.
 * Then search for "mechanical physic".
