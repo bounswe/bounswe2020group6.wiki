@@ -33,8 +33,8 @@
 
 1. 3 development subgroups (android, backend, frontend) are created.
     1. Android subgroup members: Cihat Kapusuz, Doğukan Kalkan, Ezgi Gülperi Er, Tuba Çibuk.
-    2. Backend subgroup members: Hamza Işıktaş, Hazer Babur, Muhammed Enes Toptaş, Ömer Faruk Doğru.
-    3. Frontend subgroup members: Ali Ramazan Mert, Cemre Efe Karakaş, Emilcan Arıcan, Ömer Faruk Özdemir.
+    2. Backend subgroup members: Hamza Işıktaş, Hazer Babur, Muhammed Enes Toptaş, Ömer Faruk Özdemir.
+    3. Frontend subgroup members: Ali Ramazan Mert, Cemre Efe Karakaş, Emilcan Arıcan, Ömer Faruk Doğru.
 2. Project requirements will be revised and updated.
 3. User scenarios and mockups will be revised and updated.
 4. Diagrams will be revised and updated.
