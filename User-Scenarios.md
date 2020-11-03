@@ -28,8 +28,6 @@
 * 3 . He decides to register since all actions require to be registered.
 * 4 . He fills the registration form.
 * 5 . He searches for "mechanical physic".
-* 6 . He finds a paper related to it.
-* 7 . He opens the document to read it.
 
 
 ### Acceptance criteria
