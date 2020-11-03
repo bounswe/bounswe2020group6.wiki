@@ -26,7 +26,7 @@
   * [Class Diagram](https://github.com/bounswe/bounswe2020group6/wiki/Class-Diagram)
   * [Sequence Diagrams](https://github.com/bounswe/bounswe2020group6/wiki/Sequence-Diagrams)
 
-### 🗓 Meeting Notes
+### 🗓 Meeting Notes 352
 * [Meeting #1 (13.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-1)
 * [Meeting #2 (20.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-2)
 * [Meeting #3 (27.02.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-3)
@@ -39,7 +39,10 @@
 * [Meeting #10 (07.05.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-10)
 * [Meeting #11 (14.05.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-11)
 * [Meeting #12 (21.05.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-12)
+
+### 🗓 Meeting Notes 451
 * [Meeting #13 (27.10.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-13)
+* [Meeting #14 (03.11.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-14)
 
 ### Milestones
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
