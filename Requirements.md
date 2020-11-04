@@ -58,7 +58,7 @@
 
     - **1.1.23.1** Users shall be able to provide information about the research area, recent publications and affiliation.
     - **1.1.23.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
-    - **1.1.23.3** Users shall be able to edit their own profile page. 
+    - **1.1.23.3** Users shall be able to edit their own profile page and make some personal information private. 
     - **1.1.23.4** Users shall be able to see invitations that are sent from the other users.  
     - **1.1.23.5** Users shall be able to see ratings and comments that are made by other users. 
     - **1.1.23.6** Users shall be able to see their followers.
