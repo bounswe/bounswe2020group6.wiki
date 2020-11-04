@@ -91,7 +91,7 @@
     - **1.1.26.2** Users shall not be able to see private projects/papers unless being a contributor of that project/paper.
     - **1.1.26.3** Users shall be able to filter search results with regards to the tag, research area, topic, scope and difficulty.
     - **1.1.26.4** Users shall be able to find related posts searching related keywords.
-    - **1.1.26.5** Users shall be able to view description of papers/journals/projects/conferences related to their activities, profile and interests.
+    - **1.1.26.5** Users shall be able to view abstract and description of papers/journals/projects/conferences related to their activities, profile and interests.
 
 - #### **1.1.27 Events Page**
 
