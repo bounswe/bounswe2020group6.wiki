@@ -27,72 +27,78 @@
 - ### **1.1 User Requirements**
 
 - #### **1.1.1 Registration**
-    - **1.1.1.1** Users shall be able to register by providing name, surname, unique email address and password
-    - **1.1.1.2** Users shall validate the e-mail address for completing the registration phase
-    - **1.1.1.3** Users shall specify the research interests by tags
-    - **1.1.1.4** Users shall provide the information about affiliation
+    - **1.1.1.1** Users shall be able to register by providing name, surname, unique email address and password.
+    - **1.1.1.2** Users shall validate the e-mail address for completing the registration phase.
+    - **1.1.1.3** Users shall specify the research interests by tags.
+    - **1.1.1.4** Users shall provide the information about affiliation.
 
-- **1.1.2** Users shall be able to search and view users, public papers and projects
-- **1.1.3** Users shall be able to view profile pages of authors, and collaborators of papers and projects
-- **1.1.4** Users shall be able to search related information about the upcoming conferences or journal special issues
-- **1.1.5** Users shall login by email and password provided 
-- **1.1.6** Users shall be able to send request to join the public papers or projects as collaborators
-- **1.1.7** Users, as the owner of the papers or projects, shall be able to accept or reject requests
-- **1.1.8** Users shall be able to invite any user to their papers/projects
-- **1.1.9** Users shall be able to accept or reject invitations
-- **1.1.10** Users shall be able to rate and comment other users that their collaborated with during the collaboration and after the project is completed
-- **1.1.11** Users shall be able to collaborate on more than one paper/project   
-- **1.1.12** Users shall be able to have more than one paper/project topic posted
-- **1.1.13** Users shall be able to specify a deadline for the paper/project
-- **1.1.14** Users shall not be able to delete a paper/project that is in progress
-- **1.1.15** Users shall be able to log out from his account.
-- **1.1.16** Users shall be able to delete his account.
-- **1.1.17** Users shall be able to delete or update a comment they made before.
-- **1.1.18** Users shall be able to delete or update a rate they gave before.
-- **1.1.19** Users shall be able to add additional files to the collaborated projects/papers.
+- **1.1.2** Users shall login by email and password provided.
+- **1.1.3** Users shall be able to reset their passwords through their associated email. 
+- **1.1.4** Users shall be able to search and view users, public papers and projects.
+- **1.1.5** Users shall be able to view profile pages of authors, and collaborators of papers and projects.
+- **1.1.6** Users shall be able to search related information about the upcoming conferences or journal special issues.
+- **1.1.7** Users shall be able to send request to join the public papers or projects as collaborators.
+- **1.1.8** Users, as the owner of the papers or projects, shall be able to accept or reject requests.
+- **1.1.9** Users shall be able to invite any user to their papers/projects.
+- **1.1.10** Users shall be able to accept or reject invitations.
+- **1.1.11** User shall be able to disable join requests to end call for collaboration phase.
+- **1.1.12** Users shall be able to rate and comment other users that their collaborated with during the collaboration and after the project is completed.
+- **1.1.13** Users shall be able to collaborate on more than one paper/project.   
+- **1.1.14** Users shall be able to have more than one paper/project topic posted.
+- **1.1.15** Users shall be able to specify a deadline for the paper/project.
+- **1.1.16** Users shall not be able to delete a paper/project that is in progress.
+- **1.1.17** Users shall be able to log out from his account.
+- **1.1.18** Users shall be able to delete his account.
+- **1.1.19** Users shall be able to delete or update a comment they made before.
+- **1.1.20** Users shall be able to delete or update a rate they gave before.
+- **1.1.21** Users shall be able to add additional files to the collaborated projects/papers.
+- **1.1.22** Users shall be able to follow other users on the platform.
 
-- #### **1.1.20 Profile Page**
+- #### **1.1.23 Profile Page**
 
-    - **1.1.20.1** Users shall be able to provide information about the research area, recent publications and affiliation.
-    - **1.1.20.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
-    - **1.1.20.3** Users shall be able to edit their own profile page. 
-    - **1.1.20.4** Users shall be able to see invitations that are sent from the other users.  
-    - **1.1.20.5** Users shall be able to see ratings and comments that are made by other users. 
+    - **1.1.23.1** Users shall be able to provide information about the research area, recent publications and affiliation.
+    - **1.1.23.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
+    - **1.1.23.3** Users shall be able to edit their own profile page. 
+    - **1.1.23.4** Users shall be able to see invitations that are sent from the other users.  
+    - **1.1.23.5** Users shall be able to see ratings and comments that are made by other users. 
+    - **1.1.23.6** Users shall be able to see their followers.
+    - **1.1.23.7** Users shall be able to see people who they follow.
 
-- #### **1.1.21 Creating / Editing Page**
+- #### **1.1.24 Creating / Editing Page**
 
-    - **1.1.21.1** Users shall be able to provide information about: topic of the research, deadline of submission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the project is funded or not.
-    - **1.1.21.2** Users shall be able to add a summary(abstract) part.
-    - **1.1.21.3** Users shall be able to state the type of the content (Paper or Project).
-    - **1.1.21.4** Users shall be able to state whether project/paper is private or public.
-    - **1.1.21.5** Users shall be able to add collaborators during creation of a project.
-    - **1.1.21.6** Users shall be able to add tags related to project/paper.
-    - **1.1.21.7** Collaborators shall be able to track the information shared by other collaborating users.  
-    - **1.1.21.8** Collaborators shall be able to prepare document or article for submission simultaneously.
+    - **1.1.24.1** Users shall be able to provide information about: topic of the research, deadline of submission, milestones, codes, documents, result plots / figures, required skills in order to apply and if the project is funded or not.
+    - **1.1.24.2** Users shall be able to add a summary(abstract) part.
+    - **1.1.24.3** Users shall be able to state the type of the content (Paper or Project).
+    - **1.1.24.4** Users shall be able to state whether project/paper is private or public.
+    - **1.1.24.5** Users shall be able to add collaborators during creation of a project.
+    - **1.1.24.6** Users shall be able to add tags related to project/paper.
+    - **1.1.24.7** Collaborators shall be able to track the information shared by other collaborating users.  
+    - **1.1.24.8** Collaborators shall be able to prepare document or article for submission on the platform.
 
-- #### **1.1.22 Paper/Project Page**
+- #### **1.1.25 Paper/Project Page**
 
-    - **1.1.22.1** Users shall be able to create a new paper/project.
-    - **1.1.22.2** Users shall be able to see the status of their paper/project(s).
-    - **1.1.22.3** Users shall be able to edit the specifications of their paper/project(s).
-    - **1.1.22.4** Users shall be able to see their paper/project(s) in progress.
-    - **1.1.22.5** Users shall be able to edit the specifications of their paper/project(s) in progress.
-    - **1.1.22.6** Users shall be able to invite another user to collaborate on their own paper/project(s) in progress.       
-    - **1.1.22.7** Users shall be able to accept or reject other users' request to collaborate on their own paper/project
+    - **1.1.25.1** Users shall be able to create a new paper/project.
+    - **1.1.25.2** Users shall be able to see the status of their paper/project(s).
+    - **1.1.25.3** Users shall be able to edit the specifications of their paper/project(s).
+    - **1.1.25.4** Users shall be able to see their paper/project(s) in progress.
+    - **1.1.25.5** Users shall be able to edit the specifications of their paper/project(s) in progress.
+    - **1.1.25.6** Users shall be able to invite another user to collaborate on their own paper/project(s) in progress.       
+    - **1.1.25.7** Users shall be able to accept or reject other users' request to collaborate on their own paper/project
 
-- #### **1.1.23 Search Page**
+- #### **1.1.26 Search Page**
 
-    - **1.1.23.1** Users shall be able to search; other users, papers, projects, conferences and journals within the system.
-    - **1.1.23.2** Users shall not be able to see private projects/papers unless being a contributor of that project/paper.
-    - **1.1.23.3** Users shall be able to filter search results with regards to the tag, research area, topic, scope and difficulty.
-    - **1.1.23.4** Users shall be able to find related posts searching related keywords.
+    - **1.1.26.1** Users shall be able to search; other users, papers, projects, conferences and journals within the system.
+    - **1.1.26.2** Users shall not be able to see private projects/papers unless being a contributor of that project/paper.
+    - **1.1.26.3** Users shall be able to filter search results with regards to the tag, research area, topic, scope and difficulty.
+    - **1.1.26.4** Users shall be able to find related posts searching related keywords.
+    - **1.1.26.5** Users shall be able to view description of papers/journals/projects/conferences related to their activities, profile and interests.
 
-- #### **1.1.24 Events Page**
+- #### **1.1.27 Events Page**
 
-    - **1.1.24.1** Users shall be able to see upcoming conferences.
-    - **1.1.24.2** Users shall be able to see closing deadlines of joined projects/papers.
-    - **1.1.24.3** Users shall be able to travel in the timeline to see past and future events.
-    - **1.1.24.4** Users shall be able to view particular event more detailed when clicked/tapped.
+    - **1.1.27.1** Users shall be able to see upcoming conferences.
+    - **1.1.27.2** Users shall be able to see closing deadlines of joined projects/papers.
+    - **1.1.27.3** Users shall be able to travel in the timeline to see past and future events.
+    - **1.1.27.4** Users shall be able to view particular event more detailed when clicked/tapped.
 
 - ### **1.2 System Requirements**
 
@@ -106,7 +112,7 @@
 
   - #### **1.2.2 Homepage**                                                                          
 
-    - **1.2.2.1** System shall provide a homepage for each user, showcasing recent paper/project(s).
+    - **1.2.2.1** System shall provide a homepage for each user, showcasing recent and followed users' paper/project(s).
     - **1.2.2.2** System shall provide ongoing activities of the collaborators for each user.
 
   - #### **1.2.3 Profile Page**                                                                          
@@ -116,15 +122,16 @@
 
   - #### **1.2.4 Notifications** 
 
-    - **1.2.4.1** System shall provide a notification mechanism for informing users about the incoming invitations
-    - **1.2.4.2** System shall provide a notification mechanism for informing users about whether their requests to join a project/paper accepted or rejected
-    - **1.2.4.3** System shall provide a notification mechanism for informing users about whether someone has commented/rated on their profile
+    - **1.2.4.1** System shall provide a notification mechanism for informing users about the incoming invitations.
+    - **1.2.4.2** System shall provide a notification mechanism for informing users about whether their requests to join a project/paper accepted or rejected.
+    - **1.2.4.3** System shall provide a notification mechanism for informing users about whether someone has commented/rated on their profile.
 
   - #### **1.2.5 Events** 
 
     - **1.2.5.1** System shall provide a page of events for every user.
     - **1.2.5.2** System shall fill this page with the events related to user.
 
+  - **1.2.6** System shall provide a text editor for publishing documents and articles.
 
 ## **2. Nonfunctional Requirements**
 
