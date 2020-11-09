@@ -1,6 +1,9 @@
 # View Profile #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/view-profile.png)
 
+# Follow a User #
+![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/follow.png)
+
 # Send Collaboration Invitation #
 ![](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Diagrams/Sequence%20Diagrams/send-invitation.png)
 
