@@ -1,4 +1,4 @@
-## Meeting 15 - 10.11.2020 - 15:00 - Zoom
+## Meeting 16 - 18.11.2020 - 15:00 - Zoom
 
 **Note Taker:**  
 * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karaka%C5%9F) 
@@ -43,8 +43,8 @@
 ------  
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
-| **Creating Meeting Notes 17** | _Cemre Efe Karakaş_ | _17.11.2020 23.59_ |
-| **Assigning Issues Of Week 17** | _Tuba Çibuk_| _17.11.2020 23.59_ |
+| **Creating Meeting Notes 16** | _Cemre Efe Karakaş_ | _17.11.2020 23.59_ |
+| **Assigning Issues Of Week 16** | _Tuba Çibuk_| _17.11.2020 23.59_ |
 | **Deploying the project on AWS** | _Backend team w/ Frontend support_ | _20.11.2020 23.59_ |
 | **Endpoint match for requests (ongoing)** | _Backend and Frontend Teams_ | _20.11.2020 23.59_ |
 | **Do the backend related tasks according to the project plan** | _Backend Team_ | _25.11.2020 23.59_ |
