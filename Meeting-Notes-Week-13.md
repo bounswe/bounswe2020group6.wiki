@@ -1,7 +1,7 @@
 ## Meeting 13 - 27.10.2020 - 15:00 - Zoom
 
 **Note Taker:**  
-* [Doğukan Kalkan](https://github.com/bounswe/bounswe2020group6/wiki/Do%C4%9Fukan-Kalkan) 
+* [Emilcan Arıcan](https://github.com/bounswe/bounswe2020group6/wiki/Emilcan-Ar%C4%B1can)
   
 ## Participants:  
 
