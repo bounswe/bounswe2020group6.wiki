@@ -44,6 +44,7 @@
 * [Meeting #13 (27.10.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-13)
 * [Meeting #14 (03.11.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-14)
 * [Meeting #15 (10.11.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-15)
+* [Meeting #16 (17.11.2020)](https://github.com/bounswe/bounswe2020group6/wiki/Meeting-Notes-Week-16)
 
 ### Milestones
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
