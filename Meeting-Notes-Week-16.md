@@ -1,4 +1,4 @@
-## Meeting 16 - 18.11.2020 - 15:00 - Zoom
+## Meeting 16 - 17.11.2020 - 15:00 - Zoom
 
 **Note Taker:**  
 * [Cemre Efe Karakaş](https://github.com/bounswe/bounswe2020group6/wiki/Cemre-Efe-Karaka%C5%9F) 
