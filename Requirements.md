@@ -143,7 +143,7 @@
   - **2.2.2** Applications shall be available in English.
   - **2.2.3** The system shall notify users in case of a failure.
   - **2.2.4** The system shall support Safari, Chrome and Firefox as a browser and shall support Android 6.0 and later versions.
-- ### **2.3 Perfomance & Scalability**
+- ### **2.3 Performance & Scalability**
   - **2.3.1** The system shall use caching mechanism to reduce response time.
   - **2.3.2** The system shall respond to a request at most 15 seconds.
   - **2.3.3** The system shall be able to respond up to 100 requests per second.
