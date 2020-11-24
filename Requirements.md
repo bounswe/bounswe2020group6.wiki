@@ -106,7 +106,7 @@
     - **1.2.1.1** System shall support basic search of the available content.
     - **1.2.1.2** System shall support semantic search.
     - **1.2.1.3** System shall provide a tagging system.
-    - **1.2.1.4** System shall provide a filtering system. This system filters the content such as projects/profiles showed to the user.
+    - **1.2.1.4** System shall provide a filtering system. This system filters the content such as projects/profiles shown to the user.
     - **1.2.1.5** System shall provide a recommendation mechanism that recommends journals/projects/conferences to the user based on the user activities and profile.
 
   - #### **1.2.2 Homepage**                                                                          
