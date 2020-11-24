@@ -11,7 +11,7 @@
 - **9. Basic Search:**  Only text matching based search.
 - **10. Tag:** Small labels that indicates related aspects of a project.
 - **11. Notification:** Message that informs the user about a specific event.
-- **12. Recommendation System:** System that recommends contents and projects that user might interested in.
+- **12. Recommendation System:** System that recommends contents and projects that user might be interested in.
 - **13. Conference:** An event where researchers in a field meet, present and discuss their researches.
 - **14. Academician:** Users that teach or do researchs in university.
 - **15. Public:** Projects that can be seen by all users and can be requested to join by all users. 
