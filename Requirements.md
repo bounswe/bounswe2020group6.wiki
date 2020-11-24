@@ -1,7 +1,7 @@
 # Glossary
 
 - **1. User:** A person capable of contributing to or collaborating with others Projects, and has their own profile page. Authentication is required.
-- **2. Collaborator:** A user that participates a project.
+- **2. Collaborator:** A user that participates in a project.
 - **3. Profile Page:** Page that users shall be able to share information about themselves.
 - **4. Events:** The news about upcoming conferences, meetings and important dates.
 - **5. Profile:** A visual display of personal data associated with a specific user.
