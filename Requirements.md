@@ -13,7 +13,7 @@
 - **11. Notification:** Message that informs the user about a specific event.
 - **12. Recommendation System:** System that recommends contents and projects that user might be interested in.
 - **13. Conference:** An event where researchers in a field meet, present and discuss their researches.
-- **14. Academician:** Users that teach or do researches in university.
+- **14. Academician:** Users that teach or do research in university.
 - **15. Public:** Projects that can be seen by all users and can be requested to join by all users. 
 - **16. Private:** Projects that can be seen by only collaborators and the authors of them can invite other users.
 - **17. Author:** Owner of the project.
