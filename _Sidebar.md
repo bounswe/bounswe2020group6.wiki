@@ -49,7 +49,7 @@
 ### Milestones
 * [Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M1-Group6.pdf)
 * [Milestone Report 2](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/M2-Group6.pdf)
-* [Cmpe451 Milestone Report 1](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/Cmpe451%20-%20Milestone%201%20Report.pdf)
+* [Milestone Report 1 451](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/Cmpe451%20-%20Milestone%201%20Report.pdf)
 
 
 ### 📎 Assignments
