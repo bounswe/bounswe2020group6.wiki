@@ -53,10 +53,7 @@
 | :---:      | :---:       | :---:           |
 | **Creating Meeting Notes 17** | _Ali Ramazan Mert_ | _01.12.2020 23.59_ |
 | **Assigning Issues Of Week 17** | _Hamza Işıktaş_| _01.12.2020 23.59_ |
-| **Deploying the project on AWS** | _Backend team w/ Frontend support_ | _20.11.2020 23.59_ |
-| **Endpoint match for requests (ongoing)** | _Backend and Frontend Teams_ | _20.11.2020 23.59_ |
-| **Do the backend related tasks according to the project plan** | _Backend Team_ | _25.11.2020 23.59_ |
-| **Do the frontend related tasks according to the project plan** | _Frontend Team_ | _25.11.2020 23.59_ |
-| **Do the mobile related tasks according to the project plan** | _Mobile Team_ | _25.11.2020 23.59_ |
-| **Planning the presentation** | _Tuba Çibuk_ | _22.11.2020 23.59_ |
-| **Update Project Requirements** | _Cemre Efe Karakaş_ | _22.11.2020 23.59_ |
+| **Designing follow realated pages for frontend** | _Frontend team_ | _08.12.2020 23.59_ |
+| **Designing follow realated pages for mobile** | _Android Team_ | _08.12.2020 23.59_ |
+| **Implement follow endpoints** | _Backend Team_ | _08.12.2020 23.59_ |
+| **Milestone 2 plan** | _All teams_ | _31.12.2020 23.59_ |
