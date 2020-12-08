@@ -1,4 +1,4 @@
-## Meeting 17 - 17.11.2020 - 15:00 - Zoom
+## Meeting 18   8.12.2020   15:00   Zoom
 
 **Note Taker:**  
 * [Ezgi Gülperi Er](https://github.com/bounswe/bounswe2020group6/wiki/Ezgi-G%C3%BClperi-Er) 
