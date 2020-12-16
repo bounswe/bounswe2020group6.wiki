@@ -1,4 +1,4 @@
-## Meeting 18   8.12.2020   15:00   Zoom
+## Meeting 19   15.12.2020   14:00   Zoom
 
 **Note Taker:**  
 * [Hazer Babur](https://github.com/bounswe/bounswe2020group6/wiki/Hazer-Babur)    
@@ -43,4 +43,4 @@
 ------  
 | Assignment | Assignee | Deadline |
 | :---:      | :---:       | :---:           |
-| **Creating Meeting Notes 18** | _Hazer Babur_ | _08.12.2020 23.59_ |
+| **Creating Meeting Notes 18** | _Hazer Babur_ | _16.12.2020 23.59_ |
