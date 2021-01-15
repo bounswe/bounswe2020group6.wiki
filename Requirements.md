@@ -87,7 +87,7 @@
 
     - **1.1.26.1** Users shall be able to search; other users, projects, conferences and journals within the system.
     - **1.1.26.2** Users shall not be able to see private projects unless being a contributor of that project.
-    - **1.1.26.3** Users shall be able to filter search results with regards to the tag, research area, topic, scope and difficulty.
+    - **1.1.26.3** Users shall be able to filter search results with regards to the tag.
     - **1.1.26.4** Users shall be able to find related posts searching related keywords.
     - **1.1.26.5** Users shall be able to view abstract and description of journals/projects/conferences related to their activities, profile and interests.
 
