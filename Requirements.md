@@ -41,14 +41,14 @@
 - **1.1.9** Users shall be able to invite any user to their projects.
 - **1.1.10** Users shall be able to accept or reject invitations.
 - **1.1.11** User shall be able to disable join requests to end call for collaboration phase.
-- **1.1.12** Users shall be able to rate other users.
+- **1.1.12** Users shall be able to upvote other users.
 - **1.1.13** Users shall be able to collaborate on more than one project.   
 - **1.1.14** Users shall be able to have more than one project topic posted.
 - **1.1.15** Users shall be able to specify a deadline for the project.
 - **1.1.16** Users shall not be able to delete a project that is in progress.
 - **1.1.17** Users shall be able to log out from his account.
 - **1.1.18** Users shall be able to delete his account.
-- **1.1.19** Users shall be able to delete or update a rate they gave before.
+- **1.1.19** Users shall be able to revert an upvote they gave before.
 - **1.1.20** Users shall be able to add additional files to the collaborated projects.
 - **1.1.21** Users shall be able to follow other users on the platform.
 
@@ -58,7 +58,7 @@
     - **1.1.23.2** Users shall be able to link their Google Scholar or ResearchGate accounts.  
     - **1.1.23.3** Users shall be able to edit their own profile page and make some personal information private. 
     - **1.1.23.4** Users shall be able to see invitations that are sent from the other users.  
-    - **1.1.23.5** Users shall be able to see ratings that are made by other users. 
+    - **1.1.23.5** Users shall be able to see upvotes that are made by other users. 
     - **1.1.23.6** Users shall be able to see their followers.
     - **1.1.23.7** Users shall be able to see people who they follow.
 
@@ -122,7 +122,7 @@
 
     - **1.2.4.1** System shall provide a notification mechanism for informing users about the incoming invitations.
     - **1.2.4.2** System shall provide a notification mechanism for informing users about whether their requests to join a project accepted or rejected.
-    - **1.2.4.3** System shall provide a notification mechanism for informing users about whether someone has rated on their profile.
+    - **1.2.4.3** System shall provide a notification mechanism for informing users about whether someone has upvoted on their profile.
 
   - #### **1.2.5 Events** 
 
