@@ -12,11 +12,10 @@
 - **10. Tag:** Small labels that indicates related aspects of a project.
 - **11. Notification:** Message that informs the user about a specific event.
 - **12. Recommendation System:** System that recommends contents and projects that user might be interested in.
-- **13. Conference:** An event where researchers in a field meet, present and discuss their researches.
-- **14. Academician:** Users that teach or do research in university.
-- **15. Public:** Projects that can be seen by all users and can be requested to join by all users. 
-- **16. Private:** Projects that can be seen by only collaborators and the authors of them can invite other users.
-- **17. Author:** Owner of the project.
+- **13. Academician:** Users that teach or do research in university.
+- **14. Public:** Projects that can be seen by all users and can be requested to join by all users. 
+- **15. Private:** Projects that can be seen by only collaborators and the authors of them can invite other users.
+- **16. Author:** Owner of the project.
 # **Project Requirements**
 
 ------
@@ -35,7 +34,7 @@
 - **1.1.3** Users shall be able to reset their passwords through their associated email. 
 - **1.1.4** Users shall be able to search and view users, public projects.
 - **1.1.5** Users shall be able to view profile pages of authors, and collaborators of projects.
-- **1.1.6** Users shall be able to search related information about the upcoming conferences or journal special issues.
+- **1.1.6** Users shall be able to search related information about the upcoming events.
 - **1.1.7** Users shall be able to send request to join the public projects as collaborators.
 - **1.1.8** Users, as the owner of the projects, shall be able to accept or reject requests.
 - **1.1.9** Users shall be able to invite any user to their projects.
@@ -85,15 +84,15 @@
 
 - #### **1.1.26 Search Page**
 
-    - **1.1.26.1** Users shall be able to search; other users, projects, conferences and journals within the system.
+    - **1.1.26.1** Users shall be able to search; other users, projects, and events within the system.
     - **1.1.26.2** Users shall not be able to see private projects unless being a contributor of that project.
     - **1.1.26.3** Users shall be able to filter search results with regards to the tag.
     - **1.1.26.4** Users shall be able to find related posts searching related keywords.
-    - **1.1.26.5** Users shall be able to view abstract and description of journals/projects/conferences related to their activities, profile and interests.
+    - **1.1.26.5** Users shall be able to view abstract and description of projects/events related to their activities, profile and interests.
 
 - #### **1.1.27 Events Page**
 
-    - **1.1.27.1** Users shall be able to see upcoming conferences.
+    - **1.1.27.1** Users shall be able to see upcoming events.
     - **1.1.27.2** Users shall be able to see closing deadlines of joined projects.
     - **1.1.27.3** Users shall be able to travel in the timeline to see past and future events.
     - **1.1.27.4** Users shall be able to view particular event more detailed when clicked/tapped.
@@ -106,7 +105,7 @@
     - **1.2.1.2** System shall support semantic search.
     - **1.2.1.3** System shall provide a tagging system.
     - **1.2.1.4** System shall provide a filtering system. This system filters the content such as projects/profiles shown to the user.
-    - **1.2.1.5** System shall provide a recommendation mechanism that recommends journals/projects/conferences to the user based on the user activities and profile.
+    - **1.2.1.5** System shall provide a recommendation mechanism that recommends projects/events to the user based on the user activities and profile.
 
   - #### **1.2.2 Homepage**                                                                          
 
