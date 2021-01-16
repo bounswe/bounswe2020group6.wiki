@@ -3,6 +3,7 @@ I'm an aspiring Computer Engineering student at Boğaziçi University.
 
 ## My Programming Languages
 * Python
+* **Javascript** :)
 * Java
 * C++
 * Scala
