@@ -1,4 +1,4 @@
-## Meeting 21 - 05.01.2021 - 15:00 - Zoom
+## Meeting 22 - 12.01.2021 - 15:00 - Zoom
 
 **Note Taker:**  
 * [Tuba Çibuk](https://github.com/bounswe/bounswe2020group6/wiki/G%C3%BCls%C3%BCm-Tuba-%C3%87ibuk)
