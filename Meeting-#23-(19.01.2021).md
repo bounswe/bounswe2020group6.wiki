@@ -1,4 +1,4 @@
-## Meeting 23 - 12.01.2021 - 15:00 - Zoom
+## Meeting 23 - 19.01.2021 - 15:00 - Zoom
 
 **Note Taker:**  
 * [M. Enes Toptaş](https://github.com/bounswe/bounswe2020group6/wiki/Muhammed-Enes-Topta%C5%9F)
