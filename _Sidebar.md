@@ -19,6 +19,9 @@
     * [Ahmet Berat Can](https://github.com/bounswe/bounswe2020group6/wiki/Ahmet-Berat-Can)
     * [Salih Can Özçelik](https://github.com/bounswe/bounswe2020group6/wiki/Salih-Can-%C3%96z%C3%A7elik)
 
+### User Manuals
+* [🤖 Android User Manual](https://github.com/bounswe/bounswe2020group6/wiki/Android-User-Manual)
+
 ### 💻 Project
 * [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements)
