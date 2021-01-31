@@ -1,0 +1,1 @@
+Android User Manual can be reached from [here](https://github.com/bounswe/bounswe2020group6/blob/master/Files/Android%20User%20Manual.pdf).
