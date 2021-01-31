@@ -21,6 +21,7 @@
 
 ### User Manuals
 * [🤖 Android User Manual](https://github.com/bounswe/bounswe2020group6/wiki/Android-User-Manual)
+* [🌺 Frontend User Manual](https://github.com/bounswe/bounswe2020group6/blob/master/deliverables/manual/Akademise%20Frontend%20User%20Manual.pdf)
 
 ### System Manuals
 * [🔮 Backend System Manual](https://github.com/bounswe/bounswe2020group6/wiki/Backend-System-Manual)
