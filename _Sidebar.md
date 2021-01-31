@@ -22,6 +22,9 @@
 ### User Manuals
 * [🤖 Android User Manual](https://github.com/bounswe/bounswe2020group6/wiki/Android-User-Manual)
 
+### System Manuals
+* [🔮 Backend System Manual](https://github.com/bounswe/bounswe2020group6/wiki/Backend-System-Manual)
+
 ### 💻 Project
 * [Project Description](https://github.com/bounswe/bounswe2020group6/blob/master/cmpe352-assignments/CMPE352Spring2020ProjectAcademicCollaboration.pdf)
 * [Project Requirements](https://github.com/bounswe/bounswe2020group6/wiki/Requirements)
